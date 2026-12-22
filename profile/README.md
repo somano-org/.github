@@ -1,1 +1,1 @@
-p
+![Somano banner](Somano-banner.png)
