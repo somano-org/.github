@@ -41,6 +41,6 @@
 - It's recommended to use it with a computer surpassing these specifications for the best experience:
 
   1. 2-core CPU, around 1.5 GHz to 2.0 GHz clock speeds
-  2. 8 GB RAM
+  2. 4~8 GB RAM
   3. 32 GB storage
   4. 2016+ laptops
