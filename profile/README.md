@@ -31,16 +31,12 @@
 
 ### Requirements
 
-- The **absolute** minimum requirement specifications your device should have:
+- It's recommended to use it with devices surpassing these specifications for the best experience:
 
-  1. 64-bit architecture laptops only (laptops with Intel, AMD CPUs, etc.)
-  2. 2–3 GB RAM
-  3. 16 GB storage
-  4. UEFI only (2011+ laptops, preferably not netbooks*)
+  1. UEFI only
+  2. 2-core CPU, around 1.5 GHz to 2.0 GHz clock speeds
+  3. 4 GB RAM (DDR3 or up)
+  4. 32 GB storage (SSD recommended)
+  5. 2015+ laptops
 
-- It's recommended to use it with a computer surpassing these specifications for the best experience:
-
-  1. 2-core CPU, around 1.5 GHz to 2.0 GHz clock speeds
-  2. 4~8 GB RAM
-  3. 32 GB storage
-  4. 2016+ laptops
+> It is possible to install Somano on devices that don't meet all of the requirements (except UEFI) but it is not recommended and can cause problems.
