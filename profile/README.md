@@ -33,10 +33,11 @@
 
 - It's recommended to use it with devices surpassing these specifications for the best experience:
 
-  1. UEFI only
-  2. 2-core CPU, around 1.5 GHz to 2.0 GHz clock speeds
-  3. 4 GB RAM (DDR3 or up)
-  4. 32 GB storage (SSD recommended)
-  5. 2015+ laptops
-
-> It is possible to install Somano on devices that don't meet all of the requirements (except UEFI) but it is not recommended and can cause problems.
+  - UEFI only
+  - 64 bit CPUs
+  - 2-core CPU, around 1.5 GHz to 2.0 GHz clock speeds
+  - 4 GB RAM (DDR3 or up)
+  - 32 GB storage (SSD recommended)
+  - 2015+ laptops
+  
+> It is possible to install Somano on devices that don't meet all of the requirements (except UEFI, and 64 bit CPUs) but it is not recommended and can cause problems.
